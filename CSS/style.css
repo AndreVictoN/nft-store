@@ -1,0 +1,76 @@
+* {
+    margin: 0px;
+    padding: 0px;
+    box-sizing: border-box;
+}
+
+:root {
+    --color-aqua: #31AABA;
+}
+
+body {
+    font-family: Calibri, sans-serif;
+}
+
+.container {
+    width: 90%;
+    display: grid;
+    padding: 3rem;
+    margin: 4rem auto;
+    grid-template-columns: repeat(2, 1fr);
+}
+
+.nft-image {
+    display: flex;
+    flex-direction: column;
+
+    img {
+        width: 80%;
+        border-radius: 5px;
+    }
+}
+
+.nfts {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    height: 100%;
+    gap: 3rem;
+    
+    div {
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+        border: 1px solid var(--color-aqua);
+        border-radius: 5px;
+        padding: 3rem;
+        text-align: center;
+        font-weight: 900;
+    }
+}
+
+@media(width <= 1000px)
+{
+    .container {
+        grid-template-columns: 1fr;
+    }
+
+    .nft-image {
+        margin-bottom: 3rem;
+
+        display: flex;
+        text-align: center;
+        align-items: center;
+    }
+
+    .nfts {
+        grid-template-columns: 1fr 1fr;
+    }
+}
+
+@media(width <= 500px)
+{
+    .nfts {
+        grid-template-columns: 1fr;
+    }
+}
